@@ -1,0 +1,67 @@
+# Текст на интерфејсот — сè на македонски
+
+app_title: "Свадбен поздрав"
+instructions: >
+  Кажете „Здраво живо“ — асистентот ќе одговори и ќе ве праша за името.
+  Потоа кажете ги имињата; завршува сама кога ќе замолчите или со „Готов сум“.
+
+wake_phrase: "Здраво живо"
+wake_phrase_hint: 'Кажете „Здраво живо"…'
+finished_speaking: "Готов сум"
+wake_replies:
+  - "Здраво, кажи како се викаш!"
+  - "Здраво! Кажи ми го твоето име."
+  - "Добредојде! Кого да го поздравам?"
+  - "Здраво живо! Кажи си го името — ќе те наведем до масата!"
+  - "Ајде, кажи како се викаш!"
+hold_to_listen: 'Кажете „Здраво живо"…'
+listening: "Слушам…"
+microphone: "Микрофон:"
+default_device: "Стандарден"
+type_guest_label: "Или внесете име:"
+welcome_guest: "Поздрави гостин"
+session_log: "Дневник"
+reload_config: "Превчитај конфиг"
+test_speakers: "Тест наговор"
+
+status_ready: 'Подготвено — кажете „Здраво живо" за да почнете.'
+status_wake_listening: 'Слушам — кажете „Здраво живо"…'
+status_wake_reply: "Еве ме — кажи го името…"
+status_capturing: "Кажете ги имињата… (автоматски завршува кога ќе замолчите)"
+status_wake_no_speech: 'Не слушнав имиња. Кажете „Здраво живо" и обидете се повторно.'
+status_config_reloaded: "Конфигурацијата е превчитана."
+status_testing_speakers: "Тестирам звучници…"
+status_speaker_test_done: "Тестот на звучниците е завршен."
+status_listening: "Слушам — кажете го името на гостинот…"
+status_hold_longer: "Држете го копчето подолго додека зборувате."
+status_processing: "Обработувам…"
+status_transcribing: "Препишувам говор…"
+status_finding_table: "Барам маса…"
+status_speaking: "Го кажувам поздравот…"
+status_ready_next: "Подготвено за следниот гостин."
+status_type_first: "Прво внесете име на гостин."
+status_error: "Нешто тргна наопаку."
+
+log_reloaded: "Превчитани seating.yaml и personality.yaml"
+log_typed: "Внесено"
+log_guest_said: "Гостинот кажа"
+log_empty: "(празно)"
+log_matched: "Пронајдено: {name} -> Маса {table} ({table_name})"
+log_matched_multi: "Пронајдени: {names} -> Маса {table} ({table_name})"
+log_partial: "Делумно совпаѓање — не сите имиња се на списокот."
+log_unknown: "Непознат гостин за: {transcript!r}"
+log_unclear: "Не можев јасно да го разберам внесот."
+log_says: "Кажува: {text}"
+
+missing_api_key_title: "Недостасува API клуч"
+missing_api_key_message: "Поставете ANTHROPIC_API_KEY во .env датотеката (видете .env.example)."
+speaker_test_failed_title: "Тестот на звучниците не успеа"
+error_title: "Грешка"
+
+test_speaker_phrase: "Добредојде! Свадбениот поздрав е подготвен."
+
+default_table_name: "Маса {table}"
+alias_none: "нема"
+seating_line: "- {name} (прекар: {aliases}) -> Маса {table} ({table_name})"
+guest_joke_line: "  персонална шега/белешка: {joke}"
+guest_language_line: "  јазик на одговор: {language}"

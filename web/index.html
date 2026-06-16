@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="mk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="theme-color" content="#7b2cbf" />
+    <title>Свадбен поздрав</title>
+    <link rel="stylesheet" href="/static/style.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <h1 id="event-name">Свадбен поздрав</h1>
+        <p id="instructions"></p>
+      </header>
+
+      <section class="controls">
+        <button id="listen-btn" class="listen-btn" type="button"></button>
+
+        <div class="text-row">
+          <label id="type-label" for="guest-input"></label>
+          <div class="text-input-row">
+            <input id="guest-input" type="text" autocomplete="name" enterkeyhint="go" />
+            <button id="welcome-btn" type="button"></button>
+          </div>
+        </div>
+      </section>
+
+      <p id="status" class="status"></p>
+
+      <section class="log-panel">
+        <h2 id="log-title"></h2>
+        <pre id="log"></pre>
+      </section>
+
+      <footer class="footer">
+        <button id="reload-btn" type="button"></button>
+        <button id="test-btn" type="button"></button>
+      </footer>
+    </main>
+
+    <script src="/static/app.js?v=3"></script>
+  </body>
+</html>
